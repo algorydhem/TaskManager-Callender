@@ -1,0 +1,25 @@
+:root{--primary:#4f46e5;--success:#16a34a;--warning:#d97706;--danger:#dc2626;--info:#0284c7}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:.75rem;padding:1rem}
+.dark .card{background:#1e293b;border-color:#334155}
+.inp{width:100%;padding:.45rem .7rem;border:1px solid #cbd5e1;border-radius:.5rem;background:#fff;color:inherit}
+.dark .inp{background:#0f172a;border-color:#475569}
+.btn{padding:.4rem .8rem;border:1px solid #cbd5e1;border-radius:.5rem}.dark .btn{border-color:#475569}
+.btn:hover{background:rgba(100,116,139,.12)}.btn-p{background:var(--primary);color:#fff;border-color:var(--primary)}.btn-p:hover{background:#4338ca}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.chip{font-size:.7rem;padding:.1rem .5rem;border-radius:9999px;background:rgba(100,116,139,.15)}
+.cell{min-height:6.5rem;border:1px solid #e2e8f0;padding:.25rem;cursor:pointer;overflow:hidden}.dark .cell{border-color:#334155}
+.cell:hover{background:rgba(79,70,229,.06)}.cell.today{outline:2px solid var(--primary);outline-offset:-2px}
+.ci{color:#fff;font-size:.7rem;border-radius:.25rem;padding:0 .3rem;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.col{min-width:15rem;flex:1}
+mark{background:#fde68a;color:inherit}#side{width:15rem;transition:width .15s}
+#side.collapsed{width:4.5rem}#side.collapsed .lbl{display:none}
+@media(max-width:767px){#side{position:fixed;inset:0 auto 0 0;z-index:40;transform:translateX(-100%);transition:transform .2s}#side.open{transform:none}}
+/* --- UI polish --- */
+button,[data-act],.btn{cursor:pointer}.btn{transition:background .15s,box-shadow .15s}.btn:active{transform:translateY(1px)}
+.card{box-shadow:0 1px 2px rgba(15,23,42,.05)}.dark .card{box-shadow:none}
+#modal{animation:fade .15s}#modal form{animation:pop .18s ease-out}
+@keyframes fade{from{opacity:0}}@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.num{font-size:.75rem;font-weight:600;width:1.5rem;height:1.5rem;display:grid;place-items:center;border-radius:9999px}.today .num{background:var(--primary);color:#fff}
+.cell{transition:background .15s}.ci{cursor:pointer}.ci:hover{filter:brightness(1.1)}
+select.inp{cursor:pointer}.chip{white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
